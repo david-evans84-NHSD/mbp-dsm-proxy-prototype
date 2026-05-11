@@ -1,27 +1,6 @@
 <!-- Use this page as the index for your project -->
 
-<!-- ADDING CUSTOM CSS - Add your custom CSS or Sass in /app/assets/sass/main.scss -->
-
-<!-- Extends the layout from /app/views/layout.html -->
-{% extends 'layout.html' %}
-<!--
-  In /app/views/layout.html you can:
-    - change the header and footer
-    - add custom CSS and JavaScript
--->
-
-<!--
-  Use this to set the page name which will appear at the
-  start of the <title> tag, followed by the service name.
-  This is often not needed on the homepage, where only the
-  service name is needed. You can also reuse this variable
-  within the <h1>, where they are the same.
--->
-{% set pageName = "" %}
-
-<!-- For adding a breadcrumb or back link -->
-<!-- Code examples can be found at https://service-manual.nhs.uk/design-system/components/breadcrumbs and https://service-manual.nhs.uk/design-system/components/back-link -->
-{% block beforeContent %}
+<!-- ADDING CUSTOM CS
 {% endblock %}
 
 <!-- For adding page content -->
@@ -33,34 +12,7 @@
       <!-- Add your content here -->
       <!-- Styles and components can be found at https://service-manual.nhs.uk/design-system -->
 
-<h3 id="greeting-app">Greeting</h3>
-<p>If you start your message with a greeting make sure you use "Dear" followed by the patient's name and not "Hi" or similar.</p>
-<p>Choosing which name to use depends on the context of the message. Use a first name when you want to be more encouraging or conversational. For a more formal or reassuring tone consider using a full name.</p>
 
-<div class="app-example app-example--content">
-  <strong class="nhsuk-tag app-example__heading">
-  Example
-</strong>
-  <ul>
-    <li>conversational tone – "Dear ((firstName))"</li>
-    <li>reassuring tone – "Dear ((firstName)) ((lastName))"</li>
-  </ul>
-</div>
-<p>Avoid using just a last name or first name without a greeting as it can sound impersonal.</p>
-<h3 id="greeting-app">Parent, carer and proxy</h3>
-<p>If you are writing to someone who has another person looking after their health (sometimes called a proxy), greet the patient and not their carer to avoid confusion over who the communication is intended for.</p>
-<p>Try to avoid using the word "proxy". Research has shown users prefer "carer" or "trusted person".</p>
-<p>However, for newborns or children greet the parent or carer. Try to include an identifying detail such as the name or date of birth of the child in the body of the message.</p>
-<div class="app-example app-example--content">
-  <strong class="nhsuk-tag app-example__heading">
-  Example
-</strong>
-  <ul>
-    <li>for children - "Dear parent or carer, we are inviting your child born in ((month))((year)) for free NHS vaccinations to keep them healthy."</li>
-  </ul>
-</div>
-<p>You can apply this guidance for greeting carers across all channels, including text messages, emails and paper letters.</p>
-      <hr>
 
 
     </div>
